@@ -1,0 +1,152 @@
+poweredByRetype: true
+
+outbound:
+  exclude:
+    - retype.com
+    - github.com
+    - stripe.com
+  custom: 'rel="noopener noreferrer"'
+
+breadcrumb:
+  home: ":icon-home:"
+
+# -------------------
+# Retype
+# -------------------
+
+input: ./
+output: .retype
+url: retype.com
+exclude:
+  - "about.md"
+  - "blog/"
+  - "changelog.md"
+  - "community.md"
+  - "components/"
+  - "configuration/"
+  - "faq.md"
+  - "feature-log.md"
+  - "features.md"
+  - "guides/"
+  - "hosting/"
+  - "LICENSE.md"
+  - "llms.txt"
+  - "pro/"
+  - "samples/"
+  - "templating/"
+  - "_components/"
+  - "_includes/"
+  - "static/retype.yml"
+
+branding:
+  label: v4.7-pre
+  # baseColor: "#3D855E" # Try NEW base color theme setting
+
+blog:
+  pageSize: 6
+  rss:
+    title: Retype News by RSS
+    description: Latest updates, announcements, and articles from Retype
+    copyright: © Retype 2026. All rights reserved.
+
+meta:
+  title: " - Write On! with Retype"
+  siteName: Retype
+
+generator:
+  paths: root
+
+edit:
+  repo: github.com/retypeapp/retype
+
+actions:
+  items:
+    - text: Share
+      action: share-page
+      icon: share 
+    - type: separator
+    - text: Copy page
+      action: copy-page-markdown
+      icon: copy
+    - text: Copy link
+      action: copy-page-link
+      icon: link
+    - type: separator
+    - text: View as Markdown
+      action: view-page-markdown
+      icon: markdown
+    - text: Print page
+      action: print-page
+      icon: brand-printer
+    - type: separator
+    - text: Open in ChatGPT
+      icon: brand-openai
+      action: open-in-chatgpt
+      target: blank
+    - text: Open in Claude
+      icon: brand-claude
+      action: open-in-claude
+      target: blank
+    - type: separator
+    - text: Edit on GitHub
+      icon: mark-github
+      action: edit-on-github
+      target: blank
+
+links:
+  - text: Home
+    link: /README.md
+    icon: home
+    title: Developer learning hub
+
+  - text: Tutorials
+    link: /tutorials/index.md
+    icon: book
+    title: Browse the full developer learning catalog
+
+  - text: Languages
+    link: /tutorials/languages/index.md
+    icon: code
+    title: Programming languages and skill tracks
+
+  - text: Web
+    link: /tutorials/web/index.md
+    icon: globe
+    title: Frontend and backend web development
+
+  - text: Data
+    link: /tutorials/data/index.md
+    icon: chart
+    title: Data science and analytics topics
+
+  - text: AI
+    link: /tutorials/ai/index.md
+    icon: brain
+    title: AI and ML learning paths
+
+  - text: Database
+    link: /tutorials/database/index.md
+    icon: database
+    title: SQL and database skills
+
+  - text: DevOps
+    link: /tutorials/devops/index.md
+    icon: cloud
+    title: Git, Docker, CI/CD, and cloud
+
+  - text: Admin
+    link: /admin/index.md
+    icon: gear
+    title: Manage content and editing workflow
+
+data:
+  version: "4.7.0-preview"
+  # abbreviations:
+  #   HTML: Hyper Text Markup Language
+  #   CSS: Cascading Style Sheet
+
+templating:
+  loopLimit: 2000
+
+footer:
+  copyright: "Developer Knowledge Platform"
